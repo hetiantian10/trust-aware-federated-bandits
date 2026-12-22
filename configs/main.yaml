@@ -1,0 +1,21 @@
+seed: 1
+clients: 30
+rounds: 3000
+actions: 8
+dimension: 10
+alpha: 0.8
+ridge: 1.0
+sync_interval: 50
+heterogeneity: 0.4
+context_shift: 0.5
+drift_round: 1500
+reward_drift: 0.4
+noise_std: 0.1
+unreliable_fraction: 0.2
+corruption_probability: 0.5
+corruption_scale: 2.0
+trust_decay: 0.95
+trust_temperature: 0.25
+trust_floor: 0.05
+output_dir: results/main
+

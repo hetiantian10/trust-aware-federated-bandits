@@ -1,0 +1,22 @@
+{
+  "actions": 5,
+  "alpha": 0.6,
+  "clients": 12,
+  "context_shift": 0.4,
+  "corruption_probability": 0.7,
+  "corruption_scale": 2.0,
+  "dimension": 6,
+  "drift_round": 150,
+  "heterogeneity": 0.35,
+  "noise_std": 0.1,
+  "output_dir": "results/smoke_unreliable_0.25",
+  "reward_drift": 0.35,
+  "ridge": 1.0,
+  "rounds": 300,
+  "seed": 3,
+  "sync_interval": 20,
+  "trust_decay": 0.9,
+  "trust_floor": 0.05,
+  "trust_temperature": 0.25,
+  "unreliable_fraction": 0.25
+}

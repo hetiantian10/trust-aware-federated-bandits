@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+results/**/*.csv
+results/**/*.png
+!results/.gitkeep
+!results/smoke/*.csv
+!results/smoke/*.png
+!results/smoke_unreliable_*/*.csv
+!results/smoke_unreliable_*/*.png
+
